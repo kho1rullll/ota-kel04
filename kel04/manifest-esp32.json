@@ -1,0 +1,17 @@
+{
+  "board": "esp32",
+  "latest": {
+    "version": "1.3.0",
+    "url": "https://kho1rullll.github.io/ota-kel04/kel04/fw-esp32-1.3.0.bin",
+    "md5": "db3b12d38cf79eb1946860c33903a7a9",
+    "sha256": "83259e84382c48ec2ba0efd98a0f5704cfd12db13327a425401a8e1165895c2f",
+    "size": 1124848
+  },
+  "stable": {
+    "version": "1.3.0",
+    "url": "https://kho1rullll.github.io/ota-kel04/kel04/fw-esp32-1.3.0.bin",
+    "md5": "db3b12d38cf79eb1946860c33903a7a9",
+    "sha256": "83259e84382c48ec2ba0efd98a0f5704cfd12db13327a425401a8e1165895c2f",
+    "size": 1124848
+  }
+}
